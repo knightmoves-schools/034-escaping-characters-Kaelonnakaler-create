@@ -1,6 +1,3 @@
-let thankYou = 'Dear Hannah, \n' +;
-"\tThank you for such a \"wonderful\" gift.\n" +
-'I will cherish it \'forever\'.\n\n' +
-'Sincerely,\n' +
-'Kaelonna Kaler :\\'
-document.getElementById("result").innerHTML = thankYou;
+var introduction = "introduction\n\t hello 'merry christmas' \"and happy new year\" \\ ho ho ho"; 
+
+document.getElementById("result").innerHTML = introduction;
